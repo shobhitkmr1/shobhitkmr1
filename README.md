@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/hero-banner.svg?v=light" alt="Shobhit Kumar — Full-Stack Developer" width="100%" />
+  <img src="./assets/light/hero-banner.svg" alt="Shobhit Kumar — Full-Stack Developer" width="100%" />
 </div>
 
 <div align="center">
@@ -13,7 +13,7 @@
 </div>
 
 <div align="center">
-  <img src="./assets/about-card.svg?v=light" alt="shobhit.profile.ts" width="100%" />
+  <img src="./assets/light/about-card.svg" alt="shobhit.profile.ts" width="100%" />
 </div>
 
 ---
@@ -21,10 +21,10 @@
 ### Featured Projects
 
 <p align="center">
-  <a href="https://github.com/shobhitkmr1/BBI2"><img src="./assets/project-bbi2.svg?v=light" alt="BBI2 - Blood Bank India" width="48%" /></a>&nbsp;&nbsp;<a href="https://github.com/shobhitkmr1/portfolio"><img src="./assets/project-portfolio.svg?v=light" alt="Developer Portfolio" width="48%" /></a>
+  <a href="https://github.com/shobhitkmr1/BBI2"><img src="./assets/light/project-bbi2.svg" alt="BBI2 - Blood Bank India" width="48%" /></a>&nbsp;&nbsp;<a href="https://github.com/shobhitkmr1/portfolio"><img src="./assets/light/project-portfolio.svg" alt="Developer Portfolio" width="48%" /></a>
 </p>
 <p align="center">
-  <a href="https://github.com/shobhitkmr1/Puppeteer_DuckDuckGo_-shobhit-"><img src="./assets/project-puppeteer.svg?v=light" alt="Puppeteer Search Bot" width="48%" /></a>&nbsp;&nbsp;<a href="https://github.com/shobhitkmr1/WeatherApplication.github.io"><img src="./assets/project-weather.svg?v=light" alt="Weather Application" width="48%" /></a>
+  <a href="https://github.com/shobhitkmr1/Puppeteer_DuckDuckGo_-shobhit-"><img src="./assets/light/project-puppeteer.svg" alt="Puppeteer Search Bot" width="48%" /></a>&nbsp;&nbsp;<a href="https://github.com/shobhitkmr1/WeatherApplication.github.io"><img src="./assets/light/project-weather.svg" alt="Weather Application" width="48%" /></a>
 </p>
 
 ---
