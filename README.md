@@ -55,13 +55,11 @@
 
 ---
 
-<details>
-  <summary>Contribution Snake</summary>
-  <br />
-  <div align="center">
-    <img src="./grid-snake.svg" alt="GitHub Contribution Snake" width="100%" />
-  </div>
-</details>
+### Contribution Snake
+
+<div align="center">
+  <img src="./grid-snake.svg" alt="GitHub Contribution Snake" width="100%" />
+</div>
 
 <p align="center">
   <sub>Built with craft by <a href="https://github.com/shobhitkmr1">Shobhit Kumar</a> · <a href="https://shobhit-portfolio.netlify.app/">shobhit-portfolio.netlify.app</a></sub>
