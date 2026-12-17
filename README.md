@@ -20,16 +20,12 @@
 
 ### Featured Projects
 
-<table>
-  <tr>
-    <td width="50%"><a href="https://github.com/shobhitkmr1/BBI2"><img src="./assets/project-bbi2.svg" alt="BBI2 - Blood Bank India" width="100%" /></a></td>
-    <td width="50%"><a href="https://github.com/shobhitkmr1/portfolio"><img src="./assets/project-portfolio.svg" alt="Developer Portfolio" width="100%" /></a></td>
-  </tr>
-  <tr>
-    <td width="50%"><a href="https://github.com/shobhitkmr1/Puppeteer_DuckDuckGo_-shobhit-"><img src="./assets/project-puppeteer.svg" alt="Puppeteer Search Bot" width="100%" /></a></td>
-    <td width="50%"><a href="https://github.com/shobhitkmr1/WeatherApplication.github.io"><img src="./assets/project-weather.svg" alt="Weather Application" width="100%" /></a></td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/shobhitkmr1/BBI2"><img src="./assets/project-bbi2.svg" alt="BBI2 - Blood Bank India" width="48%" /></a>&nbsp;&nbsp;<a href="https://github.com/shobhitkmr1/portfolio"><img src="./assets/project-portfolio.svg" alt="Developer Portfolio" width="48%" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/shobhitkmr1/Puppeteer_DuckDuckGo_-shobhit-"><img src="./assets/project-puppeteer.svg" alt="Puppeteer Search Bot" width="48%" /></a>&nbsp;&nbsp;<a href="https://github.com/shobhitkmr1/WeatherApplication.github.io"><img src="./assets/project-weather.svg" alt="Weather Application" width="48%" /></a>
+</p>
 
 ---
 
