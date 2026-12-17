@@ -1,0 +1,33 @@
+<svg width="860" height="205" viewBox="0 0 860 205" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Developer profile summary card">
+  <style>
+    .tab { font-family: 'Cascadia Code', Consolas, monospace; font-size: 12px; fill: #CBD5E1; font-weight: 600; }
+    .ln { font-family: 'Cascadia Code', Consolas, monospace; font-size: 12.5px; fill: #475569; }
+    .kw { font-family: 'Cascadia Code', Consolas, monospace; font-size: 13px; fill: #C084FC; }
+    .prop { font-family: 'Cascadia Code', Consolas, monospace; font-size: 13px; fill: #38BDF8; }
+    .str { font-family: 'Cascadia Code', Consolas, monospace; font-size: 13px; fill: #34D399; }
+    .punc { font-family: 'Cascadia Code', Consolas, monospace; font-size: 13px; fill: #94A3B8; }
+  </style>
+
+  <rect width="860" height="205" rx="14" fill="#0D1117" stroke="#30363D" />
+  <path d="M0 14C0 6.26801 6.26801 0 14 0H846C853.732 0 860 6.26801 860 14V38H0V14Z" fill="#161B22" />
+  <line x1="0" y1="38" x2="860" y2="38" stroke="#30363D" />
+
+  <circle cx="22" cy="19" r="5" fill="#FF5F56" />
+  <circle cx="40" cy="19" r="5" fill="#FFBD2E" />
+  <circle cx="58" cy="19" r="5" fill="#27C93F" />
+  <text x="84" y="23" class="tab">shobhit.profile.ts</text>
+
+  <text x="20" y="66" class="ln">01</text>
+  <text x="20" y="88" class="ln">02</text>
+  <text x="20" y="110" class="ln">03</text>
+  <text x="20" y="132" class="ln">04</text>
+  <text x="20" y="154" class="ln">05</text>
+  <text x="20" y="176" class="ln">06</text>
+
+  <text x="54" y="66"><tspan class="kw">export const </tspan><tspan class="prop">developer</tspan><tspan class="punc"> = {</tspan></text>
+  <text x="74" y="88"><tspan class="prop">name</tspan><tspan class="punc">: </tspan><tspan class="str">"Shobhit Kumar"</tspan><tspan class="punc">, </tspan><tspan class="prop">location</tspan><tspan class="punc">: </tspan><tspan class="str">"India"</tspan><tspan class="punc">,</tspan></text>
+  <text x="74" y="110"><tspan class="prop">role</tspan><tspan class="punc">: </tspan><tspan class="str">"Full-Stack Developer &amp; Self-Learner"</tspan><tspan class="punc">,</tspan></text>
+  <text x="74" y="132"><tspan class="prop">stack</tspan><tspan class="punc">: [</tspan><tspan class="str">"TypeScript"</tspan><tspan class="punc">, </tspan><tspan class="str">"React / Next.js"</tspan><tspan class="punc">, </tspan><tspan class="str">"C# / ASP.NET"</tspan><tspan class="punc">, </tspan><tspan class="str">"SQL Server"</tspan><tspan class="punc">, </tspan><tspan class="str">"Python"</tspan><tspan class="punc">],</tspan></text>
+  <text x="74" y="154"><tspan class="prop">portfolio</tspan><tspan class="punc">: </tspan><tspan class="str">"https://shobhit-portfolio.netlify.app/"</tspan></text>
+  <text x="54" y="176" class="punc">};</text>
+</svg>
