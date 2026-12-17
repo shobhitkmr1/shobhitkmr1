@@ -1,19 +1,19 @@
 <div align="center">
-  <img src="./assets/hero-banner.svg" alt="Shobhit Kumar — Full-Stack Developer" width="100%" />
+  <img src="./assets/hero-banner.svg?v=light" alt="Shobhit Kumar — Full-Stack Developer" width="100%" />
 </div>
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-shobhit--portfolio.netlify.app-F8FAFC?style=for-the-badge&logo=netlify&logoColor=0284C7)](https://shobhit-portfolio.netlify.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-F8FAFC?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/shobhit-kumar-332a86129/)
-[![X / Twitter](https://img.shields.io/badge/X%20%2F%20Twitter-@shobhitkmr1-F8FAFC?style=for-the-badge&logo=x&logoColor=0F172A)](https://twitter.com/shobhitkmr1)
-[![freeCodeCamp](https://img.shields.io/badge/freeCodeCamp-Profile-F8FAFC?style=for-the-badge&logo=freecodecamp&logoColor=0F172A)](https://www.freecodecamp.org/fcca6157bd4-ba7b-40db-a44f-b9439a45049a)
+[![Portfolio](https://img.shields.io/badge/Portfolio-shobhit--portfolio.netlify.app-F8FAFC?style=for-the-badge&logo=netlify&logoColor=0284C7&labelColor=F1F5F9)](https://shobhit-portfolio.netlify.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-F8FAFC?style=for-the-badge&logo=linkedin&logoColor=0A66C2&labelColor=F1F5F9)](https://www.linkedin.com/in/shobhit-kumar-332a86129/)
+[![X / Twitter](https://img.shields.io/badge/X%20%2F%20Twitter-@shobhitkmr1-F8FAFC?style=for-the-badge&logo=x&logoColor=0F172A&labelColor=F1F5F9)](https://twitter.com/shobhitkmr1)
+[![freeCodeCamp](https://img.shields.io/badge/freeCodeCamp-Profile-F8FAFC?style=for-the-badge&logo=freecodecamp&logoColor=0F172A&labelColor=F1F5F9)](https://www.freecodecamp.org/fcca6157bd4-ba7b-40db-a44f-b9439a45049a)
 ![GitHub Followers](https://img.shields.io/github/followers/shobhitkmr1?label=Followers&style=for-the-badge&labelColor=F1F5F9&color=E2E8F0)
 
 </div>
 
 <div align="center">
-  <img src="./assets/about-card.svg" alt="shobhit.profile.ts" width="100%" />
+  <img src="./assets/about-card.svg?v=light" alt="shobhit.profile.ts" width="100%" />
 </div>
 
 ---
@@ -21,10 +21,10 @@
 ### Featured Projects
 
 <p align="center">
-  <a href="https://github.com/shobhitkmr1/BBI2"><img src="./assets/project-bbi2.svg" alt="BBI2 - Blood Bank India" width="48%" /></a>&nbsp;&nbsp;<a href="https://github.com/shobhitkmr1/portfolio"><img src="./assets/project-portfolio.svg" alt="Developer Portfolio" width="48%" /></a>
+  <a href="https://github.com/shobhitkmr1/BBI2"><img src="./assets/project-bbi2.svg?v=light" alt="BBI2 - Blood Bank India" width="48%" /></a>&nbsp;&nbsp;<a href="https://github.com/shobhitkmr1/portfolio"><img src="./assets/project-portfolio.svg?v=light" alt="Developer Portfolio" width="48%" /></a>
 </p>
 <p align="center">
-  <a href="https://github.com/shobhitkmr1/Puppeteer_DuckDuckGo_-shobhit-"><img src="./assets/project-puppeteer.svg" alt="Puppeteer Search Bot" width="48%" /></a>&nbsp;&nbsp;<a href="https://github.com/shobhitkmr1/WeatherApplication.github.io"><img src="./assets/project-weather.svg" alt="Weather Application" width="48%" /></a>
+  <a href="https://github.com/shobhitkmr1/Puppeteer_DuckDuckGo_-shobhit-"><img src="./assets/project-puppeteer.svg?v=light" alt="Puppeteer Search Bot" width="48%" /></a>&nbsp;&nbsp;<a href="https://github.com/shobhitkmr1/WeatherApplication.github.io"><img src="./assets/project-weather.svg?v=light" alt="Weather Application" width="48%" /></a>
 </p>
 
 ---
