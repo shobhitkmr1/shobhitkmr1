@@ -1,0 +1,84 @@
+<svg width="860" height="240" viewBox="0 0 860 240" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Shobhit Kumar - Full-Stack Developer">
+  <defs>
+    <linearGradient id="darkBg" x1="0" y1="0" x2="860" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0A0E14" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+    <linearGradient id="topHairline" x1="0" y1="0" x2="860" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="50%" stop-color="#818CF8" />
+      <stop offset="100%" stop-color="#34D399" />
+    </linearGradient>
+    <radialGradient id="softWash" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(730 70) scale(260 190)">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="archGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E293B" stroke-width="0.7" stroke-opacity="0.55" />
+    </pattern>
+    <clipPath id="cardClip">
+      <rect x="0.5" y="0.5" width="859" height="239" rx="16" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .title { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; font-weight: 800; font-size: 38px; fill: #F1F5F9; letter-spacing: -0.7px; }
+    .handle { font-family: 'Cascadia Code', Consolas, monospace; font-size: 13px; font-weight: 600; fill: #38BDF8; }
+    .subtitle { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; font-size: 15.5px; font-weight: 400; fill: #94A3B8; }
+    .pillText { font-family: 'Cascadia Code', Consolas, monospace; font-size: 11px; font-weight: 600; fill: #A7F3D0; letter-spacing: 0.7px; }
+    .tagText { font-family: 'Cascadia Code', Consolas, monospace; font-size: 11.5px; font-weight: 500; fill: #CBD5E1; text-anchor: middle; }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.45; transform: scale(0.82); }
+    }
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-4px); }
+    }
+    .pulseDot { animation: pulse 2.4s ease-in-out infinite; transform-origin: 54px 48px; }
+    .floatCard { animation: floatSlow 5.5s ease-in-out infinite; }
+  </style>
+
+  <g clip-path="url(#cardClip)">
+    <rect width="860" height="240" rx="16" fill="url(#darkBg)" />
+    <rect width="860" height="240" fill="url(#archGrid)" />
+    <rect width="860" height="240" fill="url(#softWash)" />
+    <rect x="0" y="0" width="860" height="2.5" fill="url(#topHairline)" />
+
+    <rect x="40" y="34" width="248" height="28" rx="14" fill="#0F172A" stroke="#1E293B" />
+    <circle cx="54" cy="48" r="4" fill="#34D399" class="pulseDot" />
+    <text x="68" y="52" class="pillText">FULL-STACK DEVELOPER · INDIA</text>
+    <text x="302" y="52" class="handle">@shobhitkmr1</text>
+
+    <text x="40" y="110" class="title">Shobhit Kumar</text>
+    <text x="40" y="143" class="subtitle">Self-learner &amp; builder crafting clean web apps, .NET systems &amp; automation.</text>
+
+    <rect x="40" y="175" width="136" height="30" rx="8" fill="#131A24" stroke="#263040" />
+    <text x="108" y="194" class="tagText">React / Next.js</text>
+
+    <rect x="186" y="175" width="110" height="30" rx="8" fill="#131A24" stroke="#263040" />
+    <text x="241" y="194" class="tagText">TypeScript</text>
+
+    <rect x="306" y="175" width="114" height="30" rx="8" fill="#131A24" stroke="#263040" />
+    <text x="363" y="194" class="tagText">.NET / SQL</text>
+
+    <rect x="430" y="175" width="110" height="30" rx="8" fill="#131A24" stroke="#263040" />
+    <text x="485" y="194" class="tagText">Automation</text>
+
+    <g class="floatCard">
+      <rect x="646" y="44" width="172" height="150" rx="14" fill="#0D1117" stroke="#263040" />
+      <circle cx="665" cy="61" r="4" fill="#475569" />
+      <circle cx="679" cy="61" r="4" fill="#475569" />
+      <circle cx="693" cy="61" r="4" fill="#475569" />
+      <line x1="646" y1="76" x2="818" y2="76" stroke="#1E293B" />
+      <text x="664" y="102" font-family="'Cascadia Code', Consolas, monospace" font-size="12.5" fill="#C084FC">const</text>
+      <text x="706" y="102" font-family="'Cascadia Code', Consolas, monospace" font-size="12.5" fill="#F1F5F9">dev = {</text>
+      <text x="676" y="124" font-family="'Cascadia Code', Consolas, monospace" font-size="12" fill="#38BDF8">learn:</text>
+      <text x="723" y="124" font-family="'Cascadia Code', Consolas, monospace" font-size="12" fill="#34D399">true,</text>
+      <text x="676" y="144" font-family="'Cascadia Code', Consolas, monospace" font-size="12" fill="#38BDF8">ship:</text>
+      <text x="717" y="144" font-family="'Cascadia Code', Consolas, monospace" font-size="12" fill="#FBBF24">"daily"</text>
+      <text x="664" y="166" font-family="'Cascadia Code', Consolas, monospace" font-size="12.5" fill="#F1F5F9">};</text>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="859" height="239" rx="16" stroke="#263040" />
+</svg>
