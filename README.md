@@ -18,7 +18,7 @@
 <p align="center">
   <a href="https://github.com/shobhitkmr1/BBI2"><img width="416" src="./assets/dusk/blood-bank.svg" alt="Blood Bank India — Find donors by city and blood group or submit a blood request. ASP.NET, C# and SQL Server." /></a>
   <a href="https://github.com/shobhitkmr1/WeatherApplication.github.io"><img width="416" src="./assets/dusk/weather.svg" alt="Weather App — Look up temperature, humidity and wind speed by city. React, Axios and CSS." /></a>
-  <a href="https://github.com/shobhitkmr1/Puppeteer_DuckDuckGo_-shobhit-"><img width="416" src="./assets/dusk/search.svg" alt="Search Bot — Collect result titles and links from DuckDuckGo searches. Node.js and Puppeteer." /></a>
+  <a href="https://github.com/shobhitkmr1/duckduckgo-search-studio"><img width="416" src="./assets/dusk/search.svg" alt="Search Bot — Collect result titles and links from DuckDuckGo searches. Node.js and Puppeteer." /></a>
   <a href="https://github.com/shobhitkmr1/portfolio"><img width="416" src="./assets/dusk/portfolio.svg" alt="Developer Portfolio — Explore my work and skills on a responsive personal site. HTML, CSS and JavaScript." /></a>
 </p>
 
